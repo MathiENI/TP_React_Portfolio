@@ -1,0 +1,38 @@
+.project-form {
+    border-radius: 7px;
+    min-width: 325px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    align-self: center;
+    background-color: var(--LightSlate);
+    justify-content: space-around;
+
+    h2 {
+        font-family: var(--MainFont);
+        color: var(--White);
+    }
+
+    .project-inputs {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+    }
+
+    input, textarea {
+        background-color: var(--White);
+        padding: 10px 30px;
+        margin: 20px 0;
+        border-radius: 10px;
+        color: var(--Navy);
+    }
+
+    button {
+        margin: 20px 0;
+
+        p {
+            margin: 0;
+        }
+    }
+}
